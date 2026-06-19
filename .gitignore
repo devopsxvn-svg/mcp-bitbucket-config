@@ -1,0 +1,20 @@
+# Never commit tokens or secrets
+.env
+*.local
+*secrets*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log

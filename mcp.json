@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "bitbucket": {
+      "command": "npx",
+      "args": ["-y", "@aashari/mcp-server-atlassian-bitbucket"],
+      "env": {
+        "ATLASSIAN_USER_EMAIL": "your-email@company.com",
+        "ATLASSIAN_API_TOKEN": "YOUR_ATLASSIAN_API_TOKEN_HERE"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "bb_list_repositories",
+        "bb_get_repository",
+        "bb_list_pull_requests",
+        "bb_get_pull_request",
+        "bb_get_pull_request_diff",
+        "bb_list_repository_branches",
+        "bb_list_pull_request_comments"
+      ]
+    }
+  }
+}
