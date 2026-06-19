@@ -148,8 +148,8 @@ Write operations (creating PRs, commenting) will prompt for confirmation.
 **Fix:** Use the workspace **slug** (lowercase, dashes), not the display name. 
 
 Example:
-- ❌ "Esoft Vietnam" (display name)
-- ✅ "esoft-vietnam" (slug)
+- ❌ "Devopsx Vietnam" (display name)
+- ✅ "devopsx-vietnam" (slug)
 
 ### 410 Deprecated API Endpoint
 
